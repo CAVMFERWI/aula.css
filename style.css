@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #000;
+}
+
+
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4)), url('Gemini_Generated_Image_iwgajsiwgajsiwga.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+}
+
+/* Configurações do Menu */
+.navbar {
+    width: 100%;
+    max-width: 1400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #fff;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 6px;
+}
+
+
+
+
+.social-icons a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0px;
+    font-size: 11px;
+    opacity: 0.7;
+   
+}
+
+
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: auto; 
+    margin-top: auto;
+}
+
+
+.discover-text {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #fff;
+    font-size: 36px;
+    margin-bottom: -15px; 
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+    z-index: 2;
+}
+
+
+.main-title {
+    font-family: 'Pinyon Script', cursive;
+    color: #fff;
+    font-weight: 400;
+    line-height: 1;
+    text-shadow: 4px 4px 15px rgba(0, 0, 0, 0.9);
+    user-select: none;
+}
+
+.cta-button {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 14px 40px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #e5e5e5;
+    transform: scale(1.05);
+}
